@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Football Viewer Pro</title>
+
+<style>
+body{
+background:black;
+color:white;
+text-align:center;
+font-family:Arial;
+}
+
+button{
+padding:15px;
+margin:10px;
+font-size:18px;
+background:red;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+iframe{
+width:95%;
+height:500px;
+border:none;
+margin-top:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>⚽ Football Matches Viewer</h1>
+
+<button onclick="openSite()">LIVE MATCHES</button>
+<button onclick="openEpl()">EPL</button>
+<button onclick="openUcl()">UCL</button>
+
+<br>
+
+<iframe id="viewer"></iframe>
+
+<script>
+function openSite(){
+document.getElementById("viewer").src =
+"https://www.scorebat.com/live/";
+}
+
+function openEpl(){
+document.getElementById("viewer").src =
+"https://www.scorebat.com/england-premier-league/";
+}
+
+function openUcl(){
+document.getElementById("viewer").src =
+"https://www.scorebat.com/champions-league/";
+}
+</script>
+
+</body>
+</html>
